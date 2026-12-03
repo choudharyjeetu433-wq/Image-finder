@@ -1,0 +1,2 @@
+import Link from 'next/link';
+export function Brand(){return <Link href="/" className="flex items-center gap-3"><span className="grid h-10 w-10 place-items-center rounded-xl gold-border text-gold font-bold">IF</span><span className="leading-tight"><b className="tracking-[.18em] text-sm">IMAGE FINDER</b><small className="block text-[9px] tracking-[.2em] muted">YOUR MEMORIES, FOUND</small></span></Link>}
